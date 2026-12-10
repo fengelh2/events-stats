@@ -6861,12 +6861,15 @@
   },
   {
     "date": "2026-12-10",
-    "snapped_at": "2026-12-10T04:01:00+00:00",
-    "total": null,
+    "snapped_at": "2026-12-10T23:56:30+00:00",
+    "total": {
+      "count": 157,
+      "count_unique": 157
+    },
     "cities": {
       "hk": {
-        "count": 0,
-        "count_unique": 0
+        "count": 24,
+        "count_unique": 24
       },
       "hk-kids": {
         "count": 35,
